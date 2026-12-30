@@ -17,3 +17,4 @@
 - MS Excel
 - Snap! Programming
 - Git and GitHub
+Updated using a cloned copy.
